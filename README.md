@@ -10,6 +10,27 @@ Drafts and polishes medical letters (discharge letters, referral and findings re
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in German; the agent answers in your language.
 
+## Features
+
+- Drafts and polishes medical letters: discharge letters, referral letters and findings reports.
+- Checks every input for patient data first, and asks you to remove it.
+- Structures the case, writes the letter with the most important information first, then runs a quality check.
+- Covers many specialties, with standard phrasing and templates.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Write a discharge letter from these notes: ...
+
+> Polish this referral letter, make it clearer
+
+> Turn these findings into a structured report
+
+## What you get
+
+A finished letter in clear medical language, plus a quality checklist.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -40,6 +61,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتساعد الأطباء يكتبوا رسائل طبية (خروج، تحويل، تقارير) بشكل احترافي، وبتتأكد ما في بيانات مرضى.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/medical-letter-assistant-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
